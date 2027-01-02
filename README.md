@@ -1,7 +1,7 @@
 # Introduction
 This project looks into the data job market! Focusing on (Non-Senior) Data Analyst roles, I explore top-paying jobs, desired skills, and where they meet (high demand and high paying skills)
 
-- Dataset provided by [Luke Barousse](/https://www.lukebarousse.com/sql)
+- Dataset provided by Luke Barousse at /https://www.lukebarousse.com/sql
 
 # Background
 This project comes from Luke Barousse's Data Analyst Bootcamp (the 35+ hour video :] ). It combines the SQL skills learned throughout the bootcamp with a dataset that can give real-world insights.
